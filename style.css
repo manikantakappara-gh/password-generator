@@ -1,0 +1,72 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.container{
+background:white;
+width:450px;
+padding:30px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 0 20px black;
+}
+
+h1{
+margin-bottom:20px;
+}
+
+.password-box{
+display:flex;
+gap:10px;
+}
+
+input{
+width:100%;
+padding:12px;
+font-size:18px;
+border-radius:8px;
+border:1px solid gray;
+}
+
+button{
+padding:12px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.password-box button{
+background:black;
+color:white;
+}
+
+.settings{
+margin:20px 0;
+}
+
+.settings input{
+width:80px;
+}
+
+.generate{
+width:100%;
+background:#667eea;
+color:white;
+font-size:18px;
+}
+
+#message{
+margin-top:15px;
+color:green;
+}

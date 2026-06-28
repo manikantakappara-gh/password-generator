@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Password Generator</h1>
+        <div class="password-box">
+            <input type="text" id="password" readonly/>
+            <button onclick="copyPassword()">Copy</button>
+        </div>
+        <div class="settings">
+            <label>Password Length</label>
+            <input type="number" id="length" value="8">
+        </div>
+        <button class="generate" onclick="generatePassword()">Generate Password</button>
+        <p id="message"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
